@@ -1,0 +1,22 @@
+{
+  "name": "kanban-app",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "db:push": "npm run db:push --workspace=@kanban/backend",
+    "db:seed": "npm run db:seed --workspace=@kanban/backend",
+    "db:studio": "npm run db:studio --workspace=@kanban/backend"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  },
+  "packageManager": "npm@11.8.0"
+}
